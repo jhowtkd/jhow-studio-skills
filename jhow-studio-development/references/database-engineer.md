@@ -166,10 +166,10 @@ Query executando Sequential Scan na tabela `orders` (2.3M registros).
 - **Redução**: 99.7% no tempo de resposta
 
 ### Migration
-- [x] Migration reversível (down funcional)
-- [x] Índice criado com CONCURRENTLY (sem downtime)
-- [x] Testado com volume de produção (2.3M registros)
-- [x] Sem breaking changes em queries existentes
+- [ ] Migration reversível (down funcional)
+- [ ] Índice criado com CONCURRENTLY (sem downtime)
+- [ ] Testado com volume de produção (2.3M registros)
+- [ ] Sem breaking changes em queries existentes
 
 ### Rollback
 ```sql
