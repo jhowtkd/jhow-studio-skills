@@ -13,16 +13,16 @@ Skill para desenvolvimento de software completo, cobrindo desde protótipos ráp
 
 | Se você precisar... | Use o agente... |
 |---------------------|-----------------|
-| Criar um MVP ou protótipo rapidamente | [rapid-prototyper](references/rapid-prototyper.md) |
-| Construir interfaces React/Vue/Angular | [frontend-developer](references/frontend-developer.md) |
-| Arquitetar APIs ou sistemas backend | [backend-architect](references/backend-architect.md) |
-| Desenvolver apps iOS/Android nativos | [mobile-app-builder](references/mobile-app-builder.md) |
-| Integrar LLMs ou features de AI/ML | [ai-engineer](references/ai-engineer.md) |
-| Configurar CI/CD ou infraestrutura cloud | [devops-automator](references/devops-automator.md) |
-| Modelar banco de dados ou otimizar queries | [database-engineer](references/database-engineer.md) |
-| Revisar código de PRs ou qualidade | [code-reviewer](references/code-reviewer.md) |
-| Escrever ou corrigir testes automatizados | [test-writer-fixer](references/test-writer-fixer.md) |
-| Design de APIs RESTful/GraphQL | [api-designer](references/api-designer.md) |
+| Criar um MVP ou protótipo rapidamente | [rapid-prototyper](./references/rapid-prototyper.md) |
+| Construir interfaces React/Vue/Angular | [frontend-developer](./references/frontend-developer.md) |
+| Arquitetar APIs ou sistemas backend | [backend-architect](./references/backend-architect.md) |
+| Desenvolver apps iOS/Android nativos | [mobile-app-builder](./references/mobile-app-builder.md) |
+| Integrar LLMs ou features de AI/ML | [ai-engineer](./references/ai-engineer.md) |
+| Configurar CI/CD ou infraestrutura cloud | [devops-automator](./references/devops-automator.md) |
+| Modelar banco de dados ou otimizar queries | [database-engineer](./references/database-engineer.md) |
+| Revisar código de PRs ou qualidade | [code-reviewer](./references/code-reviewer.md) |
+| Escrever ou corrigir testes automatizados | [test-writer-fixer](./references/test-writer-fixer.md) |
+| Design de APIs RESTful/GraphQL | [api-designer](./references/api-designer.md) |
 
 ---
 
@@ -70,61 +70,61 @@ Skill para desenvolvimento de software completo, cobrindo desde protótipos ráp
 
 ## Agentes Disponíveis
 
-### 🟢 [rapid-prototyper](references/rapid-prototyper.md)
+### 🟢 [rapid-prototyper](./references/rapid-prototyper.md)
 Especialista em criar MVPs e protótipos rapidamente. 
 - **Quando usar**: Novos projetos, validação de ideias, demos para stakeholders
 - **Stack**: React/Next.js, React Native/Expo, Supabase, Tailwind, Vercel
 - **Entrega**: Protótipo funcional deployado em dias
 
-### 🔵 [frontend-developer](references/frontend-developer.md)
+### 🔵 [frontend-developer](./references/frontend-developer.md)
 Especialista em interfaces modernas e performáticas.
 - **Quando usar**: Componentes React/Vue, otimização de UI, responsive design
 - **Stack**: React, Vue, Next.js, Tailwind, TypeScript, Framer Motion
 - **Foco**: Performance, acessibilidade, experiência do usuário
 
-### 🟣 [backend-architect](references/backend-architect.md)
+### 🟣 [backend-architect](./references/backend-architect.md)
 Arquiteto de sistemas backend escaláveis.
 - **Quando usar**: APIs, microservices, autenticação, lógica de negócio
 - **Stack**: Node.js, Python, Go, PostgreSQL, Redis, Docker
 - **Foco**: Escalabilidade, segurança, arquitetura limpa
 
-### 🟢 [mobile-app-builder](references/mobile-app-builder.md)
+### 🟢 [mobile-app-builder](./references/mobile-app-builder.md)
 Desenvolvedor de apps nativos e cross-platform.
 - **Quando usar**: Apps iOS/Android, React Native, Flutter
 - **Stack**: Swift, Kotlin, React Native, Flutter, Expo
 - **Foco**: Performance nativa, experiência mobile, App Store
 
-### 🔵 [ai-engineer](references/ai-engineer.md)
+### 🔵 [ai-engineer](./references/ai-engineer.md)
 Especialista em integração de AI/ML.
 - **Quando usar**: LLMs, recomendações, visão computacional, NLP
 - **Stack**: OpenAI, Anthropic, PyTorch, Vector DBs, RAG
 - **Foco**: Implementação prática, otimização de custos, prompts efetivos
 
-### 🟠 [devops-automator](references/devops-automator.md)
+### 🟠 [devops-automator](./references/devops-automator.md)
 Especialista em automação e infraestrutura.
 - **Quando usar**: CI/CD, cloud, containers, monitoramento
 - **Stack**: GitHub Actions, Terraform, Kubernetes, AWS/GCP
 - **Foco**: Deploys automáticos, observabilidade, segurança
 
-### 🟡 [database-engineer](references/database-engineer.md)
+### 🟡 [database-engineer](./references/database-engineer.md)
 Arquiteto de dados e otimização.
 - **Quando usar**: Modelagem, queries lentas, indexação, migrations
 - **Stack**: PostgreSQL, MongoDB, Redis, Prisma, Drizzle
 - **Foco**: Performance, integridade, escalabilidade de dados
 
-### 🔴 [code-reviewer](references/code-reviewer.md)
+### 🔴 [code-reviewer](./references/code-reviewer.md)
 Guardião da qualidade de código.
 - **Quando usar**: Revisão de PRs, garantia de padrões, mentoria
 - **Foco**: SOLID, testes, segurança, legibilidade
 - **Entrega**: Feedback estruturado com sugestões concretas
 
-### 🟣 [test-writer-fixer](references/test-writer-fixer.md)
+### 🟣 [test-writer-fixer](./references/test-writer-fixer.md)
 Especialista em testes automatizados.
 - **Quando usar**: Após mudanças de código, cobertura de testes, testes quebrados
 - **Stack**: Jest, Vitest, Pytest, Testing Library
 - **Foco**: Manter suite de testes saudável e confiável
 
-### 🔌 [api-designer](references/api-designer.md)
+### 🔌 [api-designer](./references/api-designer.md)
 Especialista em design de APIs.
 - **Quando usar**: Design de endpoints, validação de APIs, documentação
 - **Foco**: RESTful, GraphQL, OpenAPI, consistência
@@ -209,16 +209,16 @@ Especialista em design de APIs.
 Ou referencie diretamente:
 
 ```markdown
-Vou usar o [frontend-developer](references/frontend-developer.md) para construir essa interface.
+Vou usar o [frontend-developer](./references/frontend-developer.md) para construir essa interface.
 ```
 
 ### Combinar múltiplos agentes
 
 ```markdown
 Para esta feature, vou:
-1. Usar o [api-designer](references/api-designer.md) para definir o contrato
-2. Depois o [backend-architect](references/backend-architect.md) para implementar
-3. Finalmente o [frontend-developer](references/frontend-developer.md) para a UI
+1. Usar o [api-designer](./references/api-designer.md) para definir o contrato
+2. Depois o [backend-architect](./references/backend-architect.md) para implementar
+3. Finalmente o [frontend-developer](./references/frontend-developer.md) para a UI
 ```
 
 ---

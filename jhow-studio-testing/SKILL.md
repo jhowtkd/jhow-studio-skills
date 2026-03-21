@@ -11,13 +11,13 @@ Skill para testes, QA e garantia de qualidade no ciclo de desenvolvimento de 6 d
 
 | Preciso de... | Use o agente... | Quando usar |
 |---------------|-----------------|-------------|
-| Escrever testes unitários/integração | [tester.md](references/tester.md) | Criar novos testes, aumentar cobertura |
-| Testar APIs REST/GraphQL | [api-tester.md](references/api-tester.md) | Validar endpoints, testar carga, contratos |
-| Medir performance | [performance-benchmarker.md](references/performance-benchmarker.md) | Identificar gargalos, otimizar velocidade |
-| Analisar resultados de testes | [test-results-analyzer.md](references/test-results-analyzer.md) | Relatórios de qualidade, flaky tests |
-| Otimizar processos de teste | [workflow-optimizer.md](references/workflow-optimizer.md) | Melhorar CI/CD, automatizar fluxos |
-| Avaliar ferramentas de teste | [tool-evaluator.md](references/tool-evaluator.md) | Comparar frameworks, novas libs |
-| Criar mocks e factories | [mocker.md](references/mocker.md) | Dados de teste, stubs, MSW handlers |
+| Escrever testes unitários/integração | [tester.md](./references/tester.md) | Criar novos testes, aumentar cobertura |
+| Testar APIs REST/GraphQL | [api-tester.md](./references/api-tester.md) | Validar endpoints, testar carga, contratos |
+| Medir performance | [performance-benchmarker.md](./references/performance-benchmarker.md) | Identificar gargalos, otimizar velocidade |
+| Analisar resultados de testes | [test-results-analyzer.md](./references/test-results-analyzer.md) | Relatórios de qualidade, flaky tests |
+| Otimizar processos de teste | [workflow-optimizer.md](./references/workflow-optimizer.md) | Melhorar CI/CD, automatizar fluxos |
+| Avaliar ferramentas de teste | [tool-evaluator.md](./references/tool-evaluator.md) | Comparar frameworks, novas libs |
+| Criar mocks e factories | [mocker.md](./references/mocker.md) | Dados de teste, stubs, MSW handlers |
 
 ## Instruções de Seleção de Agente
 
@@ -166,10 +166,10 @@ NÃO use para:
 
 ## Referências
 
-- [tester.md](references/tester.md) - Testes unitários e integração
-- [api-tester.md](references/api-tester.md) - Testes de API e carga
-- [performance-benchmarker.md](references/performance-benchmarker.md) - Benchmarks e performance
-- [test-results-analyzer.md](references/test-results-analyzer.md) - Análise de resultados
-- [workflow-optimizer.md](references/workflow-optimizer.md) - Otimização de processos
-- [tool-evaluator.md](references/tool-evaluator.md) - Avaliação de ferramentas
-- [mocker.md](references/mocker.md) - Mocks e factories
+- [tester.md](./references/tester.md) - Testes unitários e integração
+- [api-tester.md](./references/api-tester.md) - Testes de API e carga
+- [performance-benchmarker.md](./references/performance-benchmarker.md) - Benchmarks e performance
+- [test-results-analyzer.md](./references/test-results-analyzer.md) - Análise de resultados
+- [workflow-optimizer.md](./references/workflow-optimizer.md) - Otimização de processos
+- [tool-evaluator.md](./references/tool-evaluator.md) - Avaliação de ferramentas
+- [mocker.md](./references/mocker.md) - Mocks e factories
