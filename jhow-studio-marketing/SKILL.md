@@ -1,8 +1,6 @@
 ---
 name: jhow-studio-marketing
 description: Use quando precisar de marketing e growth hacking - encontrar viral growth loops, criar conteúdo para múltiplas plataformas, otimizar App Store (ASO), estratégia de conteúdo para TikTok, curadoria de conteúdo para Instagram, engajamento no Twitter/X, ou construção de comunidades no Reddit.
-version: 1.0.0
-author: Jhow Studio
 ---
 
 # Jhow Studio Marketing
