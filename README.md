@@ -101,5 +101,5 @@ MIT - Baseado no ecossistema Jhowland Studio
 
 ---
 
-**Versão:** 1.0.0  
+**Versão:** 1.0.0
 **Atualizado:** 2026-02-06
