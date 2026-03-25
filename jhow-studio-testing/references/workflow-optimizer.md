@@ -219,4 +219,4 @@ awk '/waiting/ {sum += $2} END {print sum}' timing-log.txt
 
 **Human-AI Collaboration Principles**:
 1. AI handles repetitive, AI excels at pattern matching
-2. Humans handle creative, humans excel 
+2. Humans handle creative, humans excel
