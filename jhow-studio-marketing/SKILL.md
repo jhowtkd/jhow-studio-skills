@@ -132,12 +132,12 @@ Use esta matriz para selecionar o agente adequado rapidamente:
 
 1. **Content Creator** - Criar conteúdo pillar
    - Escrever blog post completo (2000+ palavras)
-   - Extratar 5-10 key takeaways
+   - Extrair 5-10 key takeaways
 
 2. **Content Creator** - Repurposing
    - Transformar em script de vídeo YouTube
    - Criar 5-10 posts para LinkedIn
-   - Extratar quotes para Twitter
+   - Extrair quotes para Twitter
 
 3. **TikTok Strategist** - Adaptar para TikTok
    - Identificar ângulos virais do conteúdo
@@ -151,7 +151,7 @@ Use esta matriz para selecionar o agente adequado rapidamente:
 
 5. **Twitter Engager** - Adaptar para Twitter/X
    - Criar thread a partir do post
-   - Extratar tweets standalone
+   - Extrair tweets standalone
    - Preparar quote graphics
 
 ---
