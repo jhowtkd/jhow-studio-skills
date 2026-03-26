@@ -71,7 +71,7 @@ Skill para desenvolvimento de software completo, cobrindo desde protótipos ráp
 ## Agentes Disponíveis
 
 ### 🟢 [rapid-prototyper](references/rapid-prototyper.md)
-Especialista em criar MVPs e protótipos rapidamente. 
+Especialista em criar MVPs e protótipos rapidamente.
 - **Quando usar**: Novos projetos, validação de ideias, demos para stakeholders
 - **Stack**: React/Next.js, React Native/Expo, Supabase, Tailwind, Vercel
 - **Entrega**: Protótipo funcional deployado em dias

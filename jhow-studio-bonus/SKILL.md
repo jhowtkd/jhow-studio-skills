@@ -111,7 +111,7 @@ Usuário: "Estamos debugando há horas e todos estão frustrados"
 ```
 Usuário: "Vamos começar um projeto de arquitetura microservices"
 → Agente: Ativar studio-coach
-→ Coach: "Time, esse é um projeto ambicioso! Vamos garantir que 
+→ Coach: "Time, esse é um projeto ambicioso! Vamos garantir que
    cada agente esteja alinhado e operando no seu melhor..."
 ```
 
@@ -119,7 +119,7 @@ Usuário: "Vamos começar um projeto de arquitetura microservices"
 ```
 Usuário: "Esse bug está me enlouquecendo há 3 horas"
 → Agente: Ativar joker
-→ Joker: "Por que programadores preferem modo escuro? 
+→ Joker: "Por que programadores preferem modo escuro?
    Porque luz atrai bugs! 🐛"
 ```
 
@@ -127,7 +127,7 @@ Usuário: "Esse bug está me enlouquecendo há 3 horas"
 ```
 Usuário: "Amanhã começamos a sprint de 6 dias"
 → Agente: Ativar studio-coach
-→ Coach: "Hora de reunir o time! Vou preparar todos mentalmente 
+→ Coach: "Hora de reunir o time! Vou preparar todos mentalmente
    para performance de pico..."
 ```
 
